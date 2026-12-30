@@ -2,8 +2,7 @@ export CUDA_VISIBLE_DEVICES=0,1,2,3
 export PYTHONUTF8=1
 NUM_GPUS=$(echo $CUDA_VISIBLE_DEVICES | awk -F',' '{print NF}')
 
-set -x
-export WANDB_API_KEY="Your WANDB KEY"
+# For online logging, use wandb login or inject WANDB_API_KEY outside this script.
 export ACCELERATE_LOG_LEVEL=info
 export HYDRA_FULL_ERROR=1
 LLM_PATH="YOUR LLM PATH"

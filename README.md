@@ -51,7 +51,9 @@ Set training set, `training_files` and `training_aug_files` for Co-rewarding-I, 
 - DAPO-14k: `data/dapo`
 - OpenRS: `data/open-rs`
 
-Modify the `WANDB_KEY` and `LLM_PATH` in the `Co-rewarding-I/run_corewarding-I.sh` and `Co-rewarding-I/run_corewarding-I.sh` to your own WANDB key and your downloaded LLMs. then run the following command:
+Set `LLM_PATH` in the launch script for your chosen variant. For online W&B logging, run `wandb login` interactively before training or inject `WANDB_API_KEY` through your job’s secret manager. Keep keys out of scripts and logs. Co-rewarding-II and Co-rewarding-III use offline mode and do not require a key.
+
+From the repository root, run the commands for one variant.
 
 ```bash
 # Co-rewarding-I
